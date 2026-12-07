@@ -1,6 +1,20 @@
-Ad	Clarity	Emotional appeal	Call to action	Total (/30)	One-line reason
-1	8	8	7	23	Witty, self-aware humor fits the student audience, but the joke slightly competes with the product message and "Shop now" is generic.
-2	5	6	6	17	Vague and abstract: it never names the product, so the reader has to infer it's a bottle.
-3	8	5	6	19	Clear product and benefit, but the "don't let" framing is mildly guilt-based and the emotion is flat.
-4	7	5	6	18	Informative and student-relevant ("in class"), but it reads like a spec list with little feeling.
-5	9	5	9	23	Problem-solution hook is instantly clear and "Tap to buy" is the most platform-native CTA, but the emotion is generic.
+ You are a strict advertising critic.
+
+Score each ad below from 1 to 10 on three things:
+- Clarity: is the message easy to understand?
+- Emotional appeal: does it make the reader feel something?
+- Call to action: is it clear what the reader should do?
+
+Product: Reusable water bottle (insulated steel, keeps drinks cold for 24 hours)
+Audience: College students
+Platform: Instagram
+
+Ads:
+1. Cold for 24 hours. Unlike your motivation by 3pm. Insulated steel bottle. Shop now.
+2. Make every long day feel a little easier with a drink that stays cold for 24 hours. Order today.
+3. Don't let another drink go warm. Insulated steel keeps drinks cold for 24 hours. Order today.
+4. Insulated steel. Reusable. Keeps drinks cold for 24 hours, so every sip in class is refreshing. Shop now.
+5. Tired of warm drinks? Our insulated steel bottle keeps drinks cold for 24 hours. Tap to buy.
+
+Return a table with columns: Ad number, Clarity, Emotional appeal, Call to action, Total (out of 30), One-line reason.
+Then name the best ad and explain in one sentence why.
